@@ -18,8 +18,6 @@ side makes about the other.
   account. The agent can spend, but only inside limits it cannot change.
 - [solguard](https://github.com/bugshunter666/solguard): read only risk audit for Solana
   wallets, covering mint and freeze authorities, Token-2022 extensions and real sell routes.
-- [bytex](https://github.com/bugshunter666/bytex): event driven trading engine for .NET, where
-  one strategy runs unchanged in backtest, paper and live.
 - [TRON-Security-Notes](https://github.com/bugshunter666/TRON-Security-Notes): notes on TRON and
   EVM contract vulnerabilities.
 - [bug-bounty-methodology](https://github.com/bugshunter666/bug-bounty-methodology): how I
