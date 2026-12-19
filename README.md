@@ -38,6 +38,9 @@ Stellar:
 
 - [orbit-guard](https://github.com/bugshunter666/orbit-guard): a Stellar account for an AI agent.
   It can spend, but only inside limits it cannot change.
+- [soroban-escrow-template](https://github.com/bugshunter666/soroban-escrow-template): a small
+  escrowed payment contract for Soroban, written to be copied. Per escrow accounting, payer only
+  release, a deadline the payee can claim after, 11 tests.
 - [questpot-soroban](https://github.com/ahmedayman-bounty/questpot-soroban): escrowed bounty pots
   as a Soroban contract, with per pot accounting and a live testnet deployment whose transaction
   hashes are in the repository.
