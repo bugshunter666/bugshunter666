@@ -10,7 +10,7 @@ side makes about the other.
 
 ## Tools
 
-Eleven small command line tools, each installable from its repository with one command.
+Twelve small command line tools, each installable from its repository with one command.
 
 - [sigcheck](https://github.com/bugshunter666/sigcheck): what a Solidity signature check binds.
   Nonce, deadline, chain id, verifying contract, recipient. Also a GitHub Action, and `--strict`
@@ -38,6 +38,9 @@ Eleven small command line tools, each installable from its repository with one c
   a machine point at commands that no longer exist, are failing, or run twice.
 - [csvref](https://github.com/bugshunter666/csvref): whether CSV keys exist where they should
   across files, with the record numbers, orphans, duplicate parent keys and empty keys included.
+- [unseen](https://github.com/bugshunter666/unseen): invisible and lookalike characters in a file,
+  zero-width, bidi, tag characters and Cyrillic stand-ins, with the line, the column and a safe
+  `--fix` that re-parses the result.
 
 Install any of them with `pipx install git+https://github.com/bugshunter666/<name>`. None of
 them is on PyPI; the repository and its release are the only source.
