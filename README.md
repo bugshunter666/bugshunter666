@@ -10,17 +10,26 @@ side makes about the other.
 
 ## Tools
 
-- [sshwhy](https://github.com/bugshunter666/sshwhy): explain why an SSH login failed, in one
-  cause and one fix, from your own `ssh -vvv` output. `pipx install sshwhy`.
-- [gitwhy](https://github.com/bugshunter666/gitwhy): explain what git is doing with one path, and
-  why. Names the ignore file and the line number that decided it. `pipx install gitwhy`.
+Five small command line tools, each installable from its repository with one command.
+
+- [sigcheck](https://github.com/bugshunter666/sigcheck): what a Solidity signature check binds.
+  Nonce, deadline, chain id, verifying contract, recipient. Also a GitHub Action, and `--strict`
+  for CI.
 - [proxycheck](https://github.com/bugshunter666/proxycheck): the same idea for upgradeable
   contracts. Unguarded initializers, implementations left initialisable, single-key upgrades and
-  missing storage gaps, with `--strict` for CI.
-- [sigcheck](https://github.com/bugshunter666/sigcheck): a CLI and a GitHub Action that reads
-  Solidity sources and reports what each signature check binds: nonce, deadline, chain id,
-  verifying contract, recipient. `--strict` exits non-zero so CI can gate on it. It exists because
-  a maintainer confirmed the bug it looks for.
+  missing storage gaps.
+- [sshwhy](https://github.com/bugshunter666/sshwhy): why an SSH login failed, one cause and one
+  fix, from your own `ssh -vvv` output.
+- [gitwhy](https://github.com/bugshunter666/gitwhy): what git is doing with one path, and why.
+  Names the ignore file and the line that decided it.
+- [trustaudit](https://github.com/bugshunter666/trustaudit): which root certificates this machine
+  trusts and where each came from. `save` and `diff` make it a daily check that exits non-zero
+  when a root appears.
+- [tlsdoctor](https://github.com/bugshunter666/tlsdoctor): why a TLS connection fails, with the
+  chain the server actually sent and where trust stops.
+
+Install any of them with `pipx install git+https://github.com/bugshunter666/<name>`. PyPI
+packages are coming.
 
 ## How I work
 
