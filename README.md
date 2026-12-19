@@ -14,7 +14,6 @@ side makes about the other.
   cause and one fix, from your own `ssh -vvv` output. `pipx install sshwhy`.
 - [gitwhy](https://github.com/bugshunter666/gitwhy): explain what git is doing with one path, and
   why. Names the ignore file and the line number that decided it. `pipx install gitwhy`.
-
 - [proxycheck](https://github.com/bugshunter666/proxycheck): the same idea for upgradeable
   contracts. Unguarded initializers, implementations left initialisable, single-key upgrades and
   missing storage gaps, with `--strict` for CI.
