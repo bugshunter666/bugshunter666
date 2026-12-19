@@ -10,7 +10,7 @@ side makes about the other.
 
 ## Tools
 
-Eight small command line tools, each installable from its repository with one command.
+Nine small command line tools, each installable from its repository with one command.
 
 - [sigcheck](https://github.com/bugshunter666/sigcheck): what a Solidity signature check binds.
   Nonce, deadline, chain id, verifying contract, recipient. Also a GitHub Action, and `--strict`
@@ -32,6 +32,8 @@ Eight small command line tools, each installable from its repository with one co
   chain the server actually sent and where trust stops.
 - [logrotategen](https://github.com/bugshunter666/logrotategen): a logrotate config written from
   explicit choices, checked with `logrotate -d`, printed only if logrotate accepts it.
+- [envwhere](https://github.com/bugshunter666/envwhere): where an environment variable comes from,
+  in the order your shell applies it, including the cases it cannot see.
 
 Install any of them with `pipx install git+https://github.com/bugshunter666/<name>`. None of
 them is on PyPI; the repository and its release are the only source.
