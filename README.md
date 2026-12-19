@@ -21,6 +21,12 @@ pinned block rather than trusting a commit.
 
 Security work:
 
+Accepted report: [VaultKeepR/vaultkeepr-public#117](https://github.com/VaultKeepR/vaultkeepr-public/issues/117).
+A signed fragment write carried no nonce, so an older signature could roll a fragment back; the
+maintainer confirmed the report in the issue and described the nonce fix they made. It is the
+first report of mine a team has accepted in public, and the write-up is in
+[security-notes](https://github.com/bugshunter666/security-notes).
+
 - [security-notes](https://github.com/bugshunter666/security-notes): how I review a contract,
   what a review covers, how a report is written, plus public write-ups and a negative result.
 - [evm-invariant-harness](https://github.com/bugshunter666/evm-invariant-harness): fork-based
