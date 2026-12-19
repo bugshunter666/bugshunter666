@@ -7,27 +7,49 @@ Solidity and Foundry first. I also write the off chain half, usually Node or Pyt
 lot of real bugs live where the two meet: signatures, nonces, limits, and the assumptions each
 side makes about the other.
 
+## How I work
+
+Read the deployment and the documentation, not just the repository. Write the invariant down
+before looking for the bug. Turn every candidate into a failing test on a fork, and when the
+economics do not hold, say so and drop the lead instead of writing it up.
+
+The cheapest check I run first is comparing the deployed contract with the repository it points
+at. Two of the write-ups below came from exactly that gap, and it is the reason I fork at a
+pinned block rather than trusting a commit.
+
 ## Repositories
 
+Security work:
+
+- [security-notes](https://github.com/bugshunter666/security-notes): how I review a contract,
+  what a review covers, how a report is written, plus public write-ups and a negative result.
+- [evm-invariant-harness](https://github.com/bugshunter666/evm-invariant-harness): fork-based
+  invariant testing template. Handlers with ghost accounting, an offline example that runs with
+  no RPC, and a fork example that skips unless you give it a target.
 - [eip712-voucher-redemption](https://github.com/bugshunter666/eip712-voucher-redemption): signed
   reward vouchers for an off chain game economy, with replay protection across chains and across
   contracts. Solidity vault plus a Node signing service, 20 tests.
 - [agentguard](https://github.com/bugshunter666/agentguard): a Safe module that gives an
   autonomous agent a spending mandate it cannot exceed.
-- [orbit-guard](https://github.com/bugshunter666/orbit-guard): the same idea for a Stellar
-  account. The agent can spend, but only inside limits it cannot change.
 - [solguard](https://github.com/bugshunter666/solguard): read only risk audit for Solana
   wallets, covering mint and freeze authorities, Token-2022 extensions and real sell routes.
-- [TRON-Security-Notes](https://github.com/bugshunter666/TRON-Security-Notes): notes on TRON and
-  EVM contract vulnerabilities.
-- [bug-bounty-methodology](https://github.com/bugshunter666/bug-bounty-methodology): how I
-  scope, read and test a target.
 
-## How I work
+Stellar:
 
-Read the code and the deployment, not just the repository. Write the invariant down before
-looking for the bug. Turn every candidate into a failing test on a fork, and when the economics
-do not hold, say so and drop the lead instead of writing it up.
+- [orbit-guard](https://github.com/bugshunter666/orbit-guard): a Stellar account for an AI agent.
+  It can spend, but only inside limits it cannot change.
+- [questpot-soroban](https://github.com/ahmedayman-bounty/questpot-soroban): escrowed bounty pots
+  as a Soroban contract, with per pot accounting and a live testnet deployment whose transaction
+  hashes are in the repository.
 
-I take fixed scope work: one contract, one commit hash, a report with the exploit path, the loss
-it causes and the fix.
+Other:
+
+- [questpot](https://github.com/bugshunter666/questpot): the same escrowed pot idea as a Gno.land
+  realm, before the Stellar port.
+- [quittance](https://github.com/bugshunter666/quittance): invoices in confidential USDC whose
+  amounts stay encrypted, with a receipt anyone can check.
+
+## Working with me
+
+I take scoped work: one contract or one deployment, a commit hash, and a report with the exploit
+path, the loss it causes and the fix. If I cannot reproduce it, I do not report it.
