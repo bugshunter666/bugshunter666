@@ -10,7 +10,7 @@ side makes about the other.
 
 ## Tools
 
-Seven small command line tools, each installable from its repository with one command.
+Eight small command line tools, each installable from its repository with one command.
 
 - [sigcheck](https://github.com/bugshunter666/sigcheck): what a Solidity signature check binds.
   Nonce, deadline, chain id, verifying contract, recipient. Also a GitHub Action, and `--strict`
@@ -30,9 +30,11 @@ Seven small command line tools, each installable from its repository with one co
   convert exactly rather than guessing.
 - [tlsdoctor](https://github.com/bugshunter666/tlsdoctor): why a TLS connection fails, with the
   chain the server actually sent and where trust stops.
+- [logrotategen](https://github.com/bugshunter666/logrotategen): a logrotate config written from
+  explicit choices, checked with `logrotate -d`, printed only if logrotate accepts it.
 
-Install any of them with `pipx install git+https://github.com/bugshunter666/<name>`. PyPI
-packages are coming.
+Install any of them with `pipx install git+https://github.com/bugshunter666/<name>`. None of
+them is on PyPI; the repository and its release are the only source.
 
 ## How I work
 
