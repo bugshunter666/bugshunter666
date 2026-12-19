@@ -8,6 +8,13 @@ Solidity and Foundry first. I also write the off chain half, usually Node or Pyt
 lot of real bugs live where the two meet: signatures, nonces, limits, and the assumptions each
 side makes about the other.
 
+## Tools
+
+- [sigcheck](https://github.com/bugshunter666/sigcheck): a CLI and a GitHub Action that reads
+  Solidity sources and reports what each signature check binds: nonce, deadline, chain id,
+  verifying contract, recipient. `--strict` exits non-zero so CI can gate on it. It exists because
+  a maintainer confirmed the bug it looks for.
+
 ## How I work
 
 Read the deployment and the documentation, not just the repository. Write the invariant down
