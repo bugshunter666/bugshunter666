@@ -1,7 +1,8 @@
 # Ahmed Ayman
 
 I work on smart contract security and the code around it. Most of what I do is find a way a
-contract can lose money, then prove it with a test instead of a paragraph.
+contract can lose money and then show it: a failing test where I can write one, and the exact
+code path where I cannot.
 
 Solidity and Foundry first. I also write the off chain half, usually Node or Python, because a
 lot of real bugs live where the two meet: signatures, nonces, limits, and the assumptions each
@@ -14,8 +15,9 @@ before looking for the bug. Turn every candidate into a failing test on a fork, 
 economics do not hold, say so and drop the lead instead of writing it up.
 
 The cheapest check I run first is comparing the deployed contract with the repository it points
-at. Two of the write-ups below came from exactly that gap, and it is the reason I fork at a
-pinned block rather than trusting a commit.
+at. One of the write-ups in security-notes came from exactly that gap, and another from the same
+habit applied to the documentation. It is also the reason I fork at a pinned block rather than
+trusting a commit.
 
 ## Repositories
 
@@ -34,7 +36,7 @@ first report of mine a team has accepted in public, and the write-up is in
   no RPC, and a fork example that skips unless you give it a target.
 - [eip712-voucher-redemption](https://github.com/bugshunter666/eip712-voucher-redemption): signed
   reward vouchers for an off chain game economy, with replay protection across chains and across
-  contracts. Solidity vault plus a Node signing service, 20 tests.
+  contracts. Solidity vault plus a Node signing service, 23 tests (11 Solidity, 12 Node).
 - [agentguard](https://github.com/bugshunter666/agentguard): a Safe module that gives an
   autonomous agent a spending mandate it cannot exceed.
 - [solguard](https://github.com/bugshunter666/solguard): read only risk audit for Solana
@@ -61,4 +63,5 @@ Other:
 ## Working with me
 
 I take scoped work: one contract or one deployment, a commit hash, and a report with the exploit
-path, the loss it causes and the fix. If I cannot reproduce it, I do not report it.
+path, the loss it causes and the fix. If I cannot reproduce it, the report says so rather than
+pretending otherwise.
