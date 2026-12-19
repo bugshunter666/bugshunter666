@@ -10,7 +10,7 @@ side makes about the other.
 
 ## Tools
 
-Five small command line tools, each installable from its repository with one command.
+Six small command line tools, each installable from its repository with one command.
 
 - [sigcheck](https://github.com/bugshunter666/sigcheck): what a Solidity signature check binds.
   Nonce, deadline, chain id, verifying contract, recipient. Also a GitHub Action, and `--strict`
