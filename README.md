@@ -10,7 +10,7 @@ side makes about the other.
 
 ## Tools
 
-Six small command line tools, each installable from its repository with one command.
+Seven small command line tools, each installable from its repository with one command.
 
 - [sigcheck](https://github.com/bugshunter666/sigcheck): what a Solidity signature check binds.
   Nonce, deadline, chain id, verifying contract, recipient. Also a GitHub Action, and `--strict`
@@ -25,6 +25,9 @@ Six small command line tools, each installable from its repository with one comm
 - [trustaudit](https://github.com/bugshunter666/trustaudit): which root certificates this machine
   trusts and where each came from. `save` and `diff` make it a daily check that exits non-zero
   when a root appears.
+- [unitgen](https://github.com/bugshunter666/unitgen): a systemd service and timer for a command,
+  validated with `systemd-analyze verify` before it prints them. Refuses a cron line it cannot
+  convert exactly rather than guessing.
 - [tlsdoctor](https://github.com/bugshunter666/tlsdoctor): why a TLS connection fails, with the
   chain the server actually sent and where trust stops.
 
