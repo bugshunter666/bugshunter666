@@ -10,6 +10,9 @@ side makes about the other.
 
 ## Tools
 
+- [proxycheck](https://github.com/bugshunter666/proxycheck): the same idea for upgradeable
+  contracts. Unguarded initializers, implementations left initialisable, single-key upgrades and
+  missing storage gaps, with `--strict` for CI.
 - [sigcheck](https://github.com/bugshunter666/sigcheck): a CLI and a GitHub Action that reads
   Solidity sources and reports what each signature check binds: nonce, deadline, chain id,
   verifying contract, recipient. `--strict` exits non-zero so CI can gate on it. It exists because
