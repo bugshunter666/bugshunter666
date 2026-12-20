@@ -34,6 +34,7 @@ command, tested, and has a release.
 - **[storagediff](https://github.com/bugshunter666/storagediff)**: compare two compiled storage layouts and see which change would corrupt an upgrade.
 - **[proxycheck](https://github.com/bugshunter666/proxycheck)**: unguarded initializers, implementations left initialisable, single-key upgrades, missing storage gaps.
 - **[unseen](https://github.com/bugshunter666/unseen)**: invisible and lookalike characters in a file, with the line, the column and a safe fix.
+- **[solmut](https://github.com/bugshunter666/solmut)**: mutation testing for Solidity. Changes a contract one line at a time and reports which changes the Foundry tests never notice, because a test that passes is not the same as a test that would fail.
 
 Nine more, for git, TLS, SSH, cron, systemd, CSV and log rotation, are in
 [the repositories](https://github.com/bugshunter666?tab=repositories). Install any of them with
