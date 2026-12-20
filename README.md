@@ -30,6 +30,7 @@ command, tested, and has a release.
 
 - **[deploymatch](https://github.com/bugshunter666/deploymatch)**: does the code at an address match this commit's build, byte for byte, instead of trusting a green check on an explorer.
 - **[accessmap](https://github.com/bugshunter666/accessmap)**: who actually holds the owner, admin, proxy admin and role holders at an address, and where that disagrees with the documentation.
+- **[upgradediff](https://github.com/bugshunter666/upgradediff)**: which functions an upgrade removes, and whether the proxy actually points at the new code, read from the deployed bytecode on both sides.
 - **[evm-invariant-harness](https://github.com/bugshunter666/evm-invariant-harness)**: a Foundry lab for invariant testing. Handlers with ghost accounting, an offline example, a test that proves the invariants can fail, and Halmos proofs of the handler arithmetic that run in CI.
 - **[sigcheck](https://github.com/bugshunter666/sigcheck)**: what a Solidity signature check actually binds: nonce, deadline, chain id, verifying contract, recipient. Also a GitHub Action.
 - **[selcheck](https://github.com/bugshunter666/selcheck)**: what is actually deployed at an address, whether it contains the function you care about, and what is behind the proxy.
