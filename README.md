@@ -76,6 +76,11 @@ trusting a commit.
 
 Security work:
 
+- [permit2-review](https://github.com/bugshunter666/permit2-review): a full review of the deployed
+  Permit2 contract against its own documented guarantees. Ten guarantees tested, ten held, six
+  observations, no vulnerabilities, and the evidence recomputed against the chain. A clean result
+  with a named scope is a real result; this is what a review of mine looks like.
+
 Accepted report: [VaultKeepR/vaultkeepr-public#117](https://github.com/VaultKeepR/vaultkeepr-public/issues/117).
 A signed fragment write carried no nonce, so an older signature could roll a fragment back; the
 maintainer confirmed the report in the issue and described the nonce fix they made. It is the
