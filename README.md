@@ -31,12 +31,13 @@ command, tested, and has a release.
 - **[evm-invariant-harness](https://github.com/bugshunter666/evm-invariant-harness)**: a Foundry lab for invariant testing. Handlers with ghost accounting, an offline example, a test that proves the invariants can fail, and Halmos proofs of the handler arithmetic that run in CI.
 - **[sigcheck](https://github.com/bugshunter666/sigcheck)**: what a Solidity signature check actually binds: nonce, deadline, chain id, verifying contract, recipient. Also a GitHub Action.
 - **[selcheck](https://github.com/bugshunter666/selcheck)**: what is actually deployed at an address, whether it contains the function you care about, and what is behind the proxy.
+- **[deploymatch](https://github.com/bugshunter666/deploymatch)**: does the code at an address match this commit's build, byte for byte, instead of trusting a green check on an explorer.
 - **[storagediff](https://github.com/bugshunter666/storagediff)**: compare two compiled storage layouts and see which change would corrupt an upgrade.
 - **[proxycheck](https://github.com/bugshunter666/proxycheck)**: unguarded initializers, implementations left initialisable, single-key upgrades, missing storage gaps.
 - **[unseen](https://github.com/bugshunter666/unseen)**: invisible and lookalike characters in a file, with the line, the column and a safe fix.
 - **[solmut](https://github.com/bugshunter666/solmut)**: mutation testing for Solidity. Changes a contract one line at a time and reports which changes the Foundry tests never notice, because a test that passes is not the same as a test that would fail.
 
-Nine more, for git, TLS, SSH, cron, systemd, CSV and log rotation, are in
+Twelve more, for git, TLS, SSH, cron, systemd, CSV, log rotation, storage layouts and ABIs, are in
 [the repositories](https://github.com/bugshunter666?tab=repositories). Install any of them with
 `pipx install git+https://github.com/bugshunter666/<name>`.
 
