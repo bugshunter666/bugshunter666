@@ -1,12 +1,28 @@
 # Ahmed Ayman
 
-I work on smart contract security and the code around it. Most of what I do is find a way a
-contract can lose money and then show it: a failing test where I can write one, and the exact
-code path where I cannot.
+Smart contract security: reviews of deployed contracts, and the tooling to do them.
+
+The work is the same shape every time. Read the deployment and the documentation, not just the
+repository. Write down what must always be true about the money. Then try to break it, and when
+it breaks, leave behind something that proves it: a failing test on a pinned fork where I can
+write one, and the exact code path where I cannot.
 
 Solidity and Foundry first. I also write the off chain half, usually Node or Python, because a
 lot of real bugs live where the two meet: signatures, nonces, limits, and the assumptions each
 side makes about the other.
+
+Everything below is public and runnable: the fuzzing lab, the twelve command line tools, and the
+repositories the method came out of.
+
+## Start here
+
+- **[evm-invariant-harness](https://github.com/bugshunter666/evm-invariant-harness)** — the
+  fuzzing lab. A reusable handler library, ghost accounting, a worked example, and a proof that
+  the invariants can fail. This is the repository that shows how I work rather than one result.
+- **[security-notes](https://github.com/bugshunter666/security-notes)** — the method written
+  down: what a review covers, how a report is written, and public write-ups.
+- **[sigcheck](https://github.com/bugshunter666/sigcheck)** — what a Solidity signature check
+  actually binds. Also a GitHub Action, so a replayed signature shows up in a diff.
 
 ## Tools
 
