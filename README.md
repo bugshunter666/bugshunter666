@@ -90,12 +90,24 @@ Stellar:
   as a Soroban contract, with per pot accounting and a live testnet deployment whose transaction
   hashes are in the repository.
 
-Other:
+Other public work:
 
 - [questpot](https://github.com/bugshunter666/questpot): the same escrowed pot idea as a Gno.land
   realm, before the Stellar port.
 - [quittance](https://github.com/bugshunter666/quittance): invoices in confidential USDC whose
   amounts stay encrypted, with a receipt anyone can check.
+- [sealed-bid-launch](https://github.com/bugshunter666/sealed-bid-launch): sealed-bid launch on
+  BNB testnet. Bidders commit a hidden price, reveal after the window, and every winner pays the
+  same clearing price.
+- [bytex](https://github.com/bugshunter666/bytex): an event-driven trading engine for .NET. One
+  strategy runs unchanged in backtest, paper and live, with fixed-point money and exchange
+  adapters.
+- [TRON-Security-Notes](https://github.com/bugshunter666/TRON-Security-Notes): research notes on
+  TRON and EVM contract vulnerabilities.
+- [bug-bounty-methodology](https://github.com/bugshunter666/bug-bounty-methodology): the recon
+  and triage method I follow, written down so it can be checked.
+- [cut-opengame](https://github.com/bugshunter666/cut-opengame): a hot-seat party game, built for
+  a game jam.
 
 ## Working with me
 
