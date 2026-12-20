@@ -6,7 +6,7 @@ I review smart contracts before they hold money, and I publish the tooling I use
 Ten documented guarantees tested against the bytecode on chain, ten held, six observations, no
 vulnerabilities, and every cryptographic constant recomputed independently.
 
-**Want your contract reviewed?** [Open an issue on any repository below](https://github.com/bugshunter666/permit2-review/issues/new) with the address and what worries you, or write to ahmedayman1234dsa@gmail.com. I take one contract or one deployment at a time.
+**Want your contract reviewed?** [Open an issue on any repository below](https://github.com/bugshunter666/permit2-review/issues/new) with the address and what worries you, or write to ahmedayman1234dsaa@gmail.com. I take one contract or one deployment at a time.
 
 ## What a review gives you
 
@@ -54,4 +54,4 @@ side makes about the other.
 One contract or one deployment, a commit hash, and a report with the exploit path, the loss it
 causes and the fix. If I cannot reproduce it, the report says so rather than pretending otherwise.
 
-[Open an issue](https://github.com/bugshunter666/permit2-review/issues/new) with the address, the chain, and what you want checked, or write to ahmedayman1234dsa@gmail.com. Both reach me.
+[Open an issue](https://github.com/bugshunter666/permit2-review/issues/new) with the address, the chain, and what you want checked, or write to ahmedayman1234dsaa@gmail.com. Both reach me.
