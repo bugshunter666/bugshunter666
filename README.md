@@ -84,6 +84,9 @@ first report of mine a team has accepted in public, and the write-up is in
 
 - [security-notes](https://github.com/bugshunter666/security-notes): how I review a contract,
   what a review covers, how a report is written, plus public write-ups and a negative result.
+- [findings](https://github.com/bugshunter666/findings): an archive of the vulnerabilities I have
+  found, each with the smallest model that shows the flaw, the fixed version, and a test that
+  fails on one and passes on the other.
 - [evm-invariant-harness](https://github.com/bugshunter666/evm-invariant-harness): fork-based
   invariant testing template. Handlers with ghost accounting, an offline example that runs with
   no RPC, and a fork example that skips unless you give it a target.
