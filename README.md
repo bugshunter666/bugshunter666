@@ -41,7 +41,7 @@ Each installs in one command, has tests and a release:
 
 ## The rest of the tooling
 
-Twenty-two tools, all with tests, a release and CI that runs them against something real.
+The rest of the tooling, grouped by the part of a review each one serves.
 
 The contract line, alongside the three above: [upgradediff](https://github.com/bugshunter666/upgradediff)
 (what an upgrade removes, read from both deployed bytecodes), [storagediff](https://github.com/bugshunter666/storagediff)
@@ -60,7 +60,9 @@ The engineering line, for the off-chain half of a review: [nginxmatch](https://g
 [trustaudit](https://github.com/bugshunter666/trustaudit), [sshwhy](https://github.com/bugshunter666/sshwhy),
 [gitwhy](https://github.com/bugshunter666/gitwhy), [envwhere](https://github.com/bugshunter666/envwhere),
 [logrotategen](https://github.com/bugshunter666/logrotategen), [unitgen](https://github.com/bugshunter666/unitgen),
-[csvref](https://github.com/bugshunter666/csvref), [unseen](https://github.com/bugshunter666/unseen).
+[csvref](https://github.com/bugshunter666/csvref), [unseen](https://github.com/bugshunter666/unseen),
+[repocheck](https://github.com/bugshunter666/repocheck) (what a GitHub account is missing: descriptions,
+topics, licences, READMEs, CI, releases).
 
 Every one of them is installable the same way: `pipx install git+https://github.com/bugshunter666/<tool>`.
 
