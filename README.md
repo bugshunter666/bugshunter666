@@ -10,13 +10,14 @@ contract or one deployment at a time.
 
 ## Tools you can install now
 
-13 command-line tools on PyPI, each installed by name. One line each on the problem it solves.
+17 command-line tools on PyPI, each installed by name. One line each on the problem it solves.
 
 - **[envwhere](https://github.com/bugshunter666/envwhere)**: where an environment variable actually comes from, in the order your shell applies it. `pipx install envwhere`
 - **[sshwhy](https://github.com/bugshunter666/sshwhy)**: why an SSH login failed, as one cause and one fix. `pipx install sshwhy`
 - **[tlsdoctor](https://github.com/bugshunter666/tlsdoctor)**: why a TLS connection fails, from the chain the server actually sent. `pipx install tlsdoctor`
 - **[logrotategen](https://github.com/bugshunter666/logrotategen)**: writes a logrotate config, checks it with logrotate -d, then prints it. `pipx install logrotategen`
 - **[csvref](https://github.com/bugshunter666/csvref)**: orphan rows between two CSV exports, before anyone joins them. `pipx install csvref`
+- **[gitignore-why](https://github.com/bugshunter666/gitwhy)**: why a file is not showing up in git, and the command that undoes it. `pipx install gitignore-why`
 - **[sigcheck](https://github.com/bugshunter666/sigcheck)**: what a Solidity signature check actually binds: nonce, deadline, chain id, verifying contract. `pipx install sigcheck`
 - **[trustaudit](https://github.com/bugshunter666/trustaudit)**: which root certificates this machine trusts, and where each one came from. `pipx install trustaudit`
 - **[nginxmatch](https://github.com/bugshunter666/nginxmatch)**: which server block and location block answer a request, and why. `pipx install nginxmatch`
@@ -25,6 +26,9 @@ contract or one deployment at a time.
 - **[claimaudit](https://github.com/bugshunter666/claimaudit)**: checks the links, paths, addresses and tx hashes a document claims, before you publish it. `pipx install claimaudit`
 - **[accessmap](https://github.com/bugshunter666/accessmap)**: who actually holds owner, admin, proxy admin and every role at an address. `pipx install accessmap`
 - **[abidiff](https://github.com/bugshunter666/abidiff)**: what changed between two ABIs that breaks existing callers. `pipx install abidiff`
+- **[upgradediff](https://github.com/bugshunter666/upgradediff)**: what an upgrade removes, read from the deployed bytecode. `pipx install upgradediff`
+- **[solguard](https://github.com/bugshunter666/solguard)**: Solana wallet risk: mint and freeze authorities, Token-2022, real sell routes. `pipx install solguard`
+- **[storagediff](https://github.com/bugshunter666/storagediff)**: which storage-layout change would corrupt an upgrade. `pipx install storagediff`
 
 ## The review to read first
 
