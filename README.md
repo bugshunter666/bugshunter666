@@ -10,7 +10,7 @@ contract or one deployment at a time.
 
 ## Tools you can install now
 
-Six command-line tools, each installed by name. One line each on the problem it solves.
+13 command-line tools on PyPI, each installed by name. One line each on the problem it solves.
 
 - **[envwhere](https://github.com/bugshunter666/envwhere)**: where an environment variable actually comes from, in the order your shell applies it. `pipx install envwhere`
 - **[sshwhy](https://github.com/bugshunter666/sshwhy)**: why an SSH login failed, as one cause and one fix. `pipx install sshwhy`
@@ -18,6 +18,13 @@ Six command-line tools, each installed by name. One line each on the problem it 
 - **[logrotategen](https://github.com/bugshunter666/logrotategen)**: writes a logrotate config, checks it with logrotate -d, then prints it. `pipx install logrotategen`
 - **[csvref](https://github.com/bugshunter666/csvref)**: orphan rows between two CSV exports, before anyone joins them. `pipx install csvref`
 - **[sigcheck](https://github.com/bugshunter666/sigcheck)**: what a Solidity signature check actually binds: nonce, deadline, chain id, verifying contract. `pipx install sigcheck`
+- **[trustaudit](https://github.com/bugshunter666/trustaudit)**: which root certificates this machine trusts, and where each one came from. `pipx install trustaudit`
+- **[nginxmatch](https://github.com/bugshunter666/nginxmatch)**: which server block and location block answer a request, and why. `pipx install nginxmatch`
+- **[schedaudit](https://github.com/bugshunter666/schedaudit)**: dead commands, failing timers and duplicates in the machine's scheduled jobs. `pipx install schedaudit`
+- **[selcheck](https://github.com/bugshunter666/selcheck)**: what a deployed contract really contains: selectors, event topics, proxy targets, from a public RPC. `pipx install selcheck`
+- **[claimaudit](https://github.com/bugshunter666/claimaudit)**: checks the links, paths, addresses and tx hashes a document claims, before you publish it. `pipx install claimaudit`
+- **[accessmap](https://github.com/bugshunter666/accessmap)**: who actually holds owner, admin, proxy admin and every role at an address. `pipx install accessmap`
+- **[abidiff](https://github.com/bugshunter666/abidiff)**: what changed between two ABIs that breaks existing callers. `pipx install abidiff`
 
 ## The review to read first
 
