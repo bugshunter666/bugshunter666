@@ -8,6 +8,17 @@ the reviews, the findings with a reproduction that runs, and the tools I used to
 with the address, the chain and what worries you, or write to ahmedayman1234dsa@gmail.com. One
 contract or one deployment at a time.
 
+## Tools you can install now
+
+Six command-line tools, each installed by name. One line each on the problem it solves.
+
+- **[envwhere](https://github.com/bugshunter666/envwhere)**: where an environment variable actually comes from, in the order your shell applies it. `pipx install envwhere`
+- **[sshwhy](https://github.com/bugshunter666/sshwhy)**: why an SSH login failed, as one cause and one fix. `pipx install sshwhy`
+- **[tlsdoctor](https://github.com/bugshunter666/tlsdoctor)**: why a TLS connection fails, from the chain the server actually sent. `pipx install tlsdoctor`
+- **[logrotategen](https://github.com/bugshunter666/logrotategen)**: writes a logrotate config, checks it with logrotate -d, then prints it. `pipx install logrotategen`
+- **[csvref](https://github.com/bugshunter666/csvref)**: orphan rows between two CSV exports, before anyone joins them. `pipx install csvref`
+- **[sigcheck](https://github.com/bugshunter666/sigcheck)**: what a Solidity signature check actually binds: nonce, deadline, chain id, verifying contract. `pipx install sigcheck`
+
 ## The review to read first
 
 **[Permit2: ten documented guarantees, tested against the deployed contract](https://github.com/bugshunter666/permit2-review)**
@@ -64,7 +75,7 @@ The engineering line, for the off-chain half of a review: [nginxmatch](https://g
 [repocheck](https://github.com/bugshunter666/repocheck) (what a GitHub account is missing: descriptions,
 topics, licences, READMEs, CI, releases).
 
-Every one of them is installable the same way: `pipx install git+https://github.com/bugshunter666/<tool>`.
+The six tools above install by name. The rest install from their repository: `pipx install git+https://github.com/bugshunter666/<tool>`.
 
 ## How I work
 
