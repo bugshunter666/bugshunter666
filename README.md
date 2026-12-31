@@ -10,7 +10,7 @@ contract or one deployment at a time.
 
 ## Tools you can install now
 
-17 command-line tools on PyPI, each installed by name. One line each on the problem it solves.
+20 command-line tools on PyPI, each installed by name. One line each on the problem it solves.
 
 - **[envwhere](https://github.com/bugshunter666/envwhere)**: where an environment variable actually comes from, in the order your shell applies it. `pipx install envwhere`
 - **[sshwhy](https://github.com/bugshunter666/sshwhy)**: why an SSH login failed, as one cause and one fix. `pipx install sshwhy`
@@ -29,6 +29,9 @@ contract or one deployment at a time.
 - **[upgradediff](https://github.com/bugshunter666/upgradediff)**: what an upgrade removes, read from the deployed bytecode. `pipx install upgradediff`
 - **[solguard](https://github.com/bugshunter666/solguard)**: Solana wallet risk: mint and freeze authorities, Token-2022, real sell routes. `pipx install solguard`
 - **[storagediff](https://github.com/bugshunter666/storagediff)**: which storage-layout change would corrupt an upgrade. `pipx install storagediff`
+- **[deploymatch](https://github.com/bugshunter666/deploymatch)**: the code at an address is the build from a named commit, byte for byte. `pipx install deploymatch`
+- **[testgaps](https://github.com/bugshunter666/testgaps)**: which public functions no test ever calls. `pipx install testgaps`
+- **[solmut](https://github.com/bugshunter666/solmut)**: which changes to a contract the Foundry tests would not notice. `pipx install solmut`
 
 ## The review to read first
 
